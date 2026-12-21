@@ -10,15 +10,15 @@ Desarrollador Full-Stack enfocado en diseño y operación de sistemas empresaria
 
 ---
 
-## Proyectos Públicos (Muestras de Arquitectura)
+## Proyectos Públicos (Muestras de Arquitectura con CI en GitHub Actions)
 
-> Los sistemas en producción residen en repositorios privados por acuerdos con clientes. Estos repositorios públicos son implementaciones y muestras sanitizadas para auditar decisiones de diseño, esquema SQL y código TypeScript/Python.
+> Los sistemas en producción residen en repositorios privados por acuerdos con clientes. Estos repositorios públicos son implementaciones y muestras sanitizadas con pruebas automatizadas y CI verde para auditar decisiones de diseño, esquema SQL y código TypeScript/Python.
 
-| Repositorio | Enfoque Técnico | Stack |
+| Repositorio | Enfoque Técnico y Verificación | Stack |
 | :--- | :--- | :--- |
-| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | Marketplace automotriz en Next.js App Router con `React.cache`, mutaciones optimistas con rollback, flujo KYC con URLs firmadas y reserva atómica de stock (`SELECT ... FOR UPDATE`). | `Next.js` · `TypeScript` · `TanStack Query` · `PostgreSQL (Supabase)` |
-| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | Prototipo desacoplado de extracción estructurada de comprobantes de pago y triaje de incidencias con simulador CLI (`npm run simulate`), validación Zod y respaldo por reglas. | `Node.js` · `TypeScript` · `Google Gemini API` · `Zod` |
-| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | Muestra arquitectónica de esquema PostgreSQL multi-tenant (RLS basado en JWT claims y `tenant_id` denormalizado), georreferenciación Haversine y lógica de custodia de inventario GPON. | `TypeScript` · `PostgreSQL` · `Supabase SQL` · `node --test` |
+| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | Marketplace automotriz en Next.js App Router con `SELECT ... FOR UPDATE`, sandbox interactivo con `Promise.all`, protección open-redirect/PostgREST, tests y CI en GitHub Actions. | `Next.js` · `TypeScript` · `TanStack Query` · `PostgreSQL (Supabase)` |
+| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | Motor desacoplado de conciliación de pagos y triaje NOC con firma HMAC-SHA256, envelope Meta real, simulador CLI (`npm run simulate`), tests de failover mockeando `fetch` y CI verde. | `Node.js` · `TypeScript` · `Google Gemini API` · `Zod` |
+| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | Esquema SQL multi-tenant (RLS con JWT claims, FKs compuestas y RPC transaccional) verificado con pruebas reales de aislamiento contra **PostgreSQL 16** en GitHub Actions. | `TypeScript` · `PostgreSQL 16 RLS` · `Supabase SQL` · `node --test` |
 | **[`titan-architecture-case-study`](https://github.com/anthony-huice/titan-architecture-case-study)** | Caso de estudio de sistema *offline-first* para control de accesos biométrico en red local, cuadre de caja por turnos, respaldos íntegros SQLite y puente hacia Supabase Realtime. | `Python` · `SQLite` · `LAN TCP/IP` · `Supabase Realtime` |
 
 ---
@@ -28,7 +28,7 @@ Desarrollador Full-Stack enfocado en diseño y operación de sistemas empresaria
 * **Lenguajes:** TypeScript, SQL / PLpgSQL, JavaScript (Node.js), Python 3
 * **Frontend y Móvil:** Next.js (App Router, RSC), React, Tailwind CSS, TanStack Query, Zustand, Zod, React Native / Expo (PWA y Android en producción)
 * **Backend y Datos:** Node.js (Vercel Serverless, Express), PostgreSQL (Supabase, RLS, funciones RPC, triggers, índices GIN), SQLite, REST APIs, Webhooks, WebSockets
-* **Integraciones y Entorno:** Meta WhatsApp Cloud API, Google Gemini API, integraciones ERP/API, Telegram Bot API, Google Sheets API, Linux, Git / GitHub
+* **Integraciones y Entorno:** Meta WhatsApp Cloud API, Google Gemini API, integraciones ERP/API, Telegram Bot API, Google Sheets API, Linux, Git / GitHub Actions
 
 ---
 
