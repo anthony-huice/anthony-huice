@@ -1,84 +1,46 @@
-<div align="center">
+# Anthony Huice
 
-# Anthony Yariff Huice Martínez
-### Full-Stack & Mobile Engineer | Next.js · React Native (Expo) · Node.js · Python · PostgreSQL (Supabase) · AI
+**Full-Stack Software Engineer** · TypeScript · Next.js · Node.js · PostgreSQL (Supabase) · B2B Automation & LLMs
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anthony--huice-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/anthony-huice)
 [![Email](https://img.shields.io/badge/Email-anthonyhuice92%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:anthonyhuice92@gmail.com)
-[![Modalidad](https://img.shields.io/badge/Modalidad-Remoto_Full--Time_%2F_Contractor-2E7D32?style=flat)](mailto:anthonyhuice92@gmail.com)
-[![Ubicación](https://img.shields.io/badge/Ubicación-Anaco%2C_Venezuela-555?style=flat&logo=google-maps)](https://www.linkedin.com/in/anthony-huice)
+![Modalidad](https://img.shields.io/badge/Modalidad-Remoto_%28UTC--4%29-2E7D32?style=flat)
 
-<p align="center">
-  Desarrollador Full-Stack y Móvil (<b>+3 años de experiencia</b>) especializado en arquitectura y puesta en producción de sistemas empresariales de misión crítica (<b>CRM, ERP, WMS, Control de Accesos Biométrico y E-Commerce transaccional</b>). Enfoque estricto en aislamiento multi-tenant de baja latencia (<code>O(1)</code> RLS), consistencia transaccional en PostgreSQL, integración con hardware en red local y automatización operativa B2B con LLMs.
-</p>
+Desarrollador Full-Stack enfocado en diseño y operación de sistemas empresariales en producción (**CRM, ERP, WMS para operadoras ISP/FTTH, e-commerce transaccional y automatización B2B**). Trabajo principalmente con **TypeScript, Next.js (App Router), Node.js y PostgreSQL (Supabase)**, con experiencia práctica en aislamiento multi-tenant con RLS, consistencia transaccional bajo concurrencia e integraciones con APIs de mensajería y LLMs.
 
 ---
 
-</div>
+## Proyectos Públicos (Muestras de Arquitectura)
 
-## 📦 Repositorios Públicos Destacados (Portafolio de Ingeniería & Blueprints)
+> Los sistemas en producción residen en repositorios privados por acuerdos con clientes. Estos repositorios públicos son implementaciones y muestras sanitizadas para auditar decisiones de diseño, esquema SQL y código TypeScript/Python.
 
-| Repositorio Público | Arquitectura & Dominio Técnico | Stack Clave |
+| Repositorio | Enfoque Técnico | Stack |
 | :--- | :--- | :--- |
-| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | **High-Concurrency Automotive Store:** Marketplace transaccional con 42 migraciones SQL, bloqueo pesimista de stock (`SELECT ... FOR UPDATE`), renderizado híbrido SSR/ISR y *Recruiter Sandbox Mode*. | `Next.js 16 (App Router)` · `React 19` · `TypeScript` · `TanStack Query` · `Supabase` |
-| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | **B2B Payment Conciliator & NOC Triage Engine:** Motor serverless de extracción estructurada con IA, idempotencia de webhooks (`wamid`) y *Zero-Downtime Heuristic Fallback* (+200 operaciones/mes). | `Node.js` · `TypeScript` · `Google Gemini 2.0 Flash` · `WhatsApp Cloud API` · `Zod` |
-| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | **Multi-Tenant FTTH & Serialized WMS Blueprint:** Kanban con candados de campo, cálculo geodésico Haversine (NAP a hogar), firma vectorial SVG, WMS de ONUs GPON y RLS en `O(1)` sin JOINs. | `React Native` · `Expo SDK` · `TypeScript` · `PostgreSQL (O(1) RLS + GIN)` |
-| **[`titan-architecture-case-study`](https://github.com/anthony-huice/titan-architecture-case-study)** | **Biometric Access Control & RTC Drift Engine:** Orquestación multihilo (4 demonios), bloqueo físico en torniquete (`/su`), compensación de reloj RTC (`epoch 2000`) y *Hot Backups* con `PRAGMA integrity_check`. | `Python (Multithreading)` · `SQLite` · `TCP/IP Hardware Bridge` · `Supabase Realtime` |
+| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | Marketplace automotriz en Next.js App Router con `React.cache`, mutaciones optimistas con rollback, flujo KYC con URLs firmadas y reserva atómica de stock (`SELECT ... FOR UPDATE`). | `Next.js` · `TypeScript` · `TanStack Query` · `PostgreSQL (Supabase)` |
+| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | Prototipo desacoplado de extracción estructurada de comprobantes de pago y triaje de incidencias con simulador CLI (`npm run simulate`), validación Zod y respaldo por reglas. | `Node.js` · `TypeScript` · `Google Gemini API` · `Zod` |
+| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | Muestra arquitectónica de esquema PostgreSQL multi-tenant (RLS basado en JWT claims y `tenant_id` denormalizado), georreferenciación Haversine y lógica de custodia de inventario GPON. | `TypeScript` · `PostgreSQL` · `Supabase SQL` · `node --test` |
+| **[`titan-architecture-case-study`](https://github.com/anthony-huice/titan-architecture-case-study)** | Caso de estudio de sistema *offline-first* para control de accesos biométrico en red local, cuadre de caja por turnos, respaldos íntegros SQLite y puente hacia Supabase Realtime. | `Python` · `SQLite` · `LAN TCP/IP` · `Supabase Realtime` |
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Principal
 
-| Dominio | Tecnologías & Arquitectura |
-| :--- | :--- |
-| **Frontend & Móvil** | `TypeScript (Strict)` · `Next.js (App Router, RSC, SSR/ISR)` · `React 19` · `React Native` · `Expo SDK` · `PWA` · `TanStack Query` · `Zustand` · `Tailwind CSS` · `Zod` |
-| **Backend & Datos** | `Node.js` · `Express` · `PostgreSQL (Supabase)` · `Row-Level Security (RLS)` · `Funciones RPC Transaccionales` · `Triggers & Índices GIN` · `SQLite` · `REST APIs` · `WebSockets` |
-| **IA, Hardware & Cloud** | `Google Gemini API` · `Meta WhatsApp Cloud API` · `Webhooks` · `Python (Multithreading & Hardware Bridge)` · `Vercel Serverless` · `Linux` · `Git / GitHub` |
-
----
-
-## 🚀 Arquitectura de Sistemas en Producción
-
-### 📡 1. Suite Operativa Multi-Tenant CRM, ERP & WMS para ISPs (Telecom FTTH)
-Ecosistema multiplataforma (**Web, PWA y Android**) en producción activa para operadoras de fibra óptica (FTTH).
-* **Arquitectura Multi-Tenant de Latencia `O(1)`:** Modelo jerárquico de 5 niveles con propagación denormalizada de tenant, superando las **100 políticas RLS sin JOINs**, índices GIN sobre columnas JSONB y funciones RPC con `SECURITY DEFINER` ([ver blueprint público `fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)).
-* **Bot Transaccional con IA (+200 conciliaciones y tickets/mes):** Webhook serverless en Node.js con extracción determinista en **Google Gemini 2.0 Flash** y fallback heurístico local en JS para **0% caída de servicio** ([ver motor público `whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)).
-
-```mermaid
-flowchart TD
-    subgraph Campo["Clientes y Cuadrillas"]
-        WA["WhatsApp Clientes"] -->|"Mensajes y Comprobantes"| MetaAPI["Meta Cloud API"]
-        App["App Movil Expo y PWA"] -->|"GPS + GeoFotos + WMS"| SupaAPI["Supabase Client"]
-    end
-
-    subgraph Cloud["Capa Serverless e IA"]
-        MetaAPI -->|"Webhook HMAC"| VercelFunc["Node.js Serverless en Vercel"]
-        VercelFunc -->|"Extraccion JSON / Fallback JS"| Gemini["Google Gemini 2.0 Flash"]
-        Gemini -->|"Payload Validado"| VercelFunc
-        VercelFunc -->|"RPC Security Definer"| SupaDB[("PostgreSQL Multi-Tenant")]
-        SupaAPI -->|"Auth + RLS O(1) + Triggers"| SupaDB
-    end
-
-    subgraph Realtime["Sincronizacion y Almacenamiento"]
-        SupaDB -->|"WebSockets"| Kanban["Tableros Kanban Operativos"]
-        SupaDB -->|"Buckets Seguros"| Storage["Supabase Storage Evidencias"]
-    end
-```
+* **Lenguajes:** TypeScript, SQL / PLpgSQL, JavaScript (Node.js), Python 3
+* **Frontend y Móvil:** Next.js (App Router, RSC), React, Tailwind CSS, TanStack Query, Zustand, Zod, React Native / Expo (PWA y Android en producción)
+* **Backend y Datos:** Node.js (Vercel Serverless, Express), PostgreSQL (Supabase, RLS, funciones RPC, triggers, índices GIN), SQLite, REST APIs, Webhooks, WebSockets
+* **Integraciones y Entorno:** Meta WhatsApp Cloud API, Google Gemini API, integraciones ERP/API, Telegram Bot API, Google Sheets API, Linux, Git / GitHub
 
 ---
 
-### 🏋️ 2. Sistema de Control de Accesos Biométrico, Auditoría de Caja y Solvencia (`TitanClub`)
-Sistema en producción local que automatiza la comunicación con hardware biométrico/torniquete en red local (`LAN`), el control financiero por turnos (mañana/tarde) y la solvencia de membresías ([ver caso de estudio y motor `titan-architecture-case-study`](https://github.com/anthony-huice/titan-architecture-case-study)).
+## Sistemas en Producción (Resumen)
+
+* **Plataforma Operativa Multi-Tenant ISP / FTTH (`Technological Project`, 2026–Actualidad):** Suite CRM, ERP y WMS en Web, PWA y Android con flujos Kanban de ventas/instalaciones, aislamiento multi-tenant en PostgreSQL (RLS por JWT claims sin JOINs costosos), integración serverless con ERP administrativo (`SAE Plus`) y automatización de **+200 conciliaciones de pago y tickets técnicos/mes** vía WhatsApp Cloud API + Google Gemini.
+* **Sistemas Comerciales y Automatización Freelance (`Mercatodo 8000` y clientes privados, 2024–Actualidad):** Automatización administrativa (Excel/Google Sheets, Node.js/Express, PDFs y Telegram Bot API), marketplace transaccional automotriz en Next.js/PostgreSQL y **TitanClub** (control biométrico *offline-first* en Python/SQLite + panel Next.js/Supabase Realtime).
 
 ---
 
-### 🚗 3. Plataforma E-Commerce Transaccional Automotriz (`AutoParts Pro`)
-Marketplace transaccional con catálogo de alta concurrencia, 42 migraciones SQL y prevención de *overselling* mediante bloqueo pesimista de filas (`SELECT ... FOR UPDATE`) ([ver repositorio completo `autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)).
+## Educación e Idiomas
 
----
-
-## 🎓 Educación & Idiomas
-
-* **Ingeniería en Informática** — *Instituto Universitario Adventista de Venezuela (IUNAV)* · **En curso**
-* **T.S.U. en Informática** — *Instituto Universitario Adventista de Venezuela (IUNAV)* · **Culminado**
-* **Idiomas:** Español (Nativo) · Inglés (Lectura técnica — Nivel A2/B1)
+* **Ingeniería en Informática** — Instituto Universitario Adventista de Venezuela (IUNAV) · En curso
+* **T.S.U. en Informática (Técnico Superior Universitario)** — Instituto Universitario Adventista de Venezuela (IUNAV) · Culminado
+* **Idiomas:** Español (Nativo) · Inglés (Lectura y documentación técnica)
