@@ -12,13 +12,13 @@ Desarrollador Full-Stack especializado en **TypeScript, React, Next.js (App Rout
 
 ## Proyectos Públicos (Muestras de Arquitectura con CI en GitHub Actions)
 
-> Los sistemas en producción residen en repositorios privados por acuerdos con clientes. Estos repositorios públicos son muestras de arquitectura y PoCs con pruebas automatizadas y CI verde para auditar decisiones de diseño, esquema SQL y código TypeScript.
+> Los sistemas en producción residen en repositorios privados por acuerdos con clientes. Estos repositorios públicos son muestras de arquitectura y PoCs con pruebas automatizadas y CI en GitHub Actions para auditar decisiones de diseño, esquema SQL y código TypeScript.
 
-| Repositorio | Enfoque Técnico y Verificación | Stack |
-| :--- | :--- | :--- |
-| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | Esquema SQL multi-tenant con RLS por JWT claims, protección ABAC/roles en RPC transaccional y tests reales de aislamiento contra **PostgreSQL 16** en CI verde. | `TypeScript` · `PostgreSQL 16 RLS` · `Supabase SQL` · `node --test` |
-| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | Motor desacoplado de conciliación de pagos y triaje con firma **HMAC-SHA256**, envelope Meta real, simulador CLI (`npm run simulate`), tests de failover y CI verde. | `Node.js` · `TypeScript` · `Google Gemini API` · `Zod` |
-| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | **PoC / Muestra de Arquitectura** en Next.js App Router + TanStack Query demostrando bloqueo pesimista `SELECT ... FOR UPDATE`, sandbox concurrente con `Promise.all`, protección open-redirect/PostgREST y CI verde. | `Next.js` · `TypeScript` · `TanStack Query` · `PostgreSQL (Supabase)` |
+| Repositorio | Enfoque Técnico y Verificación | Stack | CI |
+| :--- | :--- | :--- | :--- |
+| **[`fieldops-isp-blueprint`](https://github.com/anthony-huice/fieldops-isp-blueprint)** | Esquema SQL multi-tenant con RLS por JWT claims, protección ABAC/roles en RPC transaccional y tests reales de aislamiento contra **PostgreSQL 16**. | `TypeScript` · `PostgreSQL 16 RLS` · `Supabase SQL` · `node --test` | [![CI](https://github.com/anthony-huice/fieldops-isp-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/anthony-huice/fieldops-isp-blueprint/actions/workflows/ci.yml) |
+| **[`whatsapp-gemini-conciliator`](https://github.com/anthony-huice/whatsapp-gemini-conciliator)** | Motor desacoplado de conciliación de pagos y triaje con firma **HMAC-SHA256**, envelope Meta real, simulador CLI (`npm run simulate`) y tests de failover. | `Node.js` · `TypeScript` · `Google Gemini API` · `Zod` | [![CI](https://github.com/anthony-huice/whatsapp-gemini-conciliator/actions/workflows/ci.yml/badge.svg)](https://github.com/anthony-huice/whatsapp-gemini-conciliator/actions/workflows/ci.yml) |
+| **[`autoparts-atomic-ecommerce`](https://github.com/anthony-huice/autoparts-atomic-ecommerce)** | **PoC / Muestra de Arquitectura** en Next.js App Router + TanStack Query demostrando bloqueo pesimista `SELECT ... FOR UPDATE`, sandbox concurrente con `Promise.all` y protección open-redirect/PostgREST. | `Next.js` · `TypeScript` · `TanStack Query` · `PostgreSQL (Supabase)` | [![CI](https://github.com/anthony-huice/autoparts-atomic-ecommerce/actions/workflows/ci.yml/badge.svg)](https://github.com/anthony-huice/autoparts-atomic-ecommerce/actions/workflows/ci.yml) |
 
 ---
 
@@ -33,8 +33,8 @@ Desarrollador Full-Stack especializado en **TypeScript, React, Next.js (App Rout
 
 ## Sistemas en Producción (Resumen)
 
-* **Technological Project (`Metrica` · SaaS CRM/ERP/WMS para ISPs FTTH, 2026–Actualidad):** Suite operativa multi-tenant en Web, PWA y Android con flujos Kanban, georreferenciación GPS, WMS serializado de ONUs, aislamiento multi-tenant en PostgreSQL (**+100 políticas RLS** por JWT claims y `tenant_id` denormalizado sin JOINs), **backend serverless de 12 endpoints** integrando el ERP administrativo (`SAE Plus`) y **+200 conciliaciones de pago y tickets/mes** vía WhatsApp Cloud API + Google Gemini con fallback heurístico.
-* **Automatización y Desarrollo Freelance (`Mercatodo 8000` y clientes privados, 2024–Actualidad):** Automatización de flujos administrativos y reportes operativos (Node.js/Express, Google Sheets API/Excel, generación de PDFs y Telegram Bot API) y aplicaciones internas/microservicios serverless en TypeScript/Node.js, SQLite y Vercel para pymes locales.
+* **Technological Project (`Metrica` · SaaS CRM/ERP/WMS para ISPs FTTH, 01/2026 – Actualidad):** Suite operativa multi-tenant en Web, PWA y Android con flujos Kanban, georreferenciación GPS, WMS serializado de ONUs, aislamiento multi-tenant en PostgreSQL (**+100 políticas RLS** por JWT claims y `tenant_id` denormalizado sin JOINs), **backend serverless de 12 endpoints** integrando el ERP administrativo (`SAE Plus`) y **+200 conciliaciones de pago y tickets/mes** vía WhatsApp Cloud API + Google Gemini con fallback heurístico.
+* **Automatización y Desarrollo Freelance (`Mercatodo 8000` y clientes privados, 06/2024 – Actualidad):** Automatización de flujos administrativos y reportes operativos (Node.js/Express, Google Sheets API/Excel, generación de PDFs y Telegram Bot API) y aplicaciones internas/microservicios serverless en TypeScript/Node.js, SQLite y Vercel para pymes locales.
 
 ---
 
